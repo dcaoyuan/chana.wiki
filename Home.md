@@ -1,10 +1,11 @@
 # Welcome to the astore wiki!
 
 ## Benchmark (Simple)
-Environment: Dell Inc. PowerEdge R420/0VD50G
+### Environment: 
 ```
-2 x Intel(R) Xeon(R) CPU E5-2420 v2 @ 2.20GHz
-CentOS Linux release 7.0.1406 (Core)
+HOST: Dell Inc. PowerEdge R420/0VD50G
+CPU: 2 x Intel(R) Xeon(R) CPU E5-2420 v2 @ 2.20GHz
+OS: CentOS Linux release 7.0.1406 (Core)
 ```
 
 ### Prepare
