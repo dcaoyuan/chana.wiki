@@ -53,7 +53,7 @@ Result:
 Document Path:          /personinfo/update/1
 Document Length:        2 bytes
 
-Document Path:          /personinfo1/put/1?benchmark_only=1024
+Document Path:          /personinfo1/put/1?benchmark_only=10240
 Document Length:        2 bytes
 
 Concurrency Level:      100
