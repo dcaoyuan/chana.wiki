@@ -4,9 +4,11 @@
 ### Environment: 
 ```
 HOST: Dell Inc. PowerEdge R420/0VD50G
-CPU: 2 x Intel(R) Xeon(R) CPU E5-2420 v2 @ 2.20GHz (12 #core, 24 #HT)
+CPU: 2 x Intel(R) Xeon(R) CPU E5-2420 v2 @ 2.20GHz (total 12 #core, 24 #HT)
 OS: CentOS Linux release 7.0.1406 (Core)
 ```
+### Client
+3 apache ab process on one machine request one server instance on another machine via 1G Ethernet.
 
 ### Prepare
 ```shell
