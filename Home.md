@@ -15,7 +15,7 @@ curl --data @PersonInfo.avsc 'http://127.0.0.1:8080/putschema/personinfo'
 ### Simple GET
 Command line:
 ```shell
-ab -c100 -n100000 -k 'http://127.0.0.1:8080/personinfo/get/1'
+ab -c100 -n100000 -k 'http://127.0.0.1:8080/personinfo/get/1?benchmark_only=10240'
 ```
 
 Result:
@@ -41,7 +41,7 @@ Transfer rate:          41035.86 [Kbytes/sec] received
 Command line:
 ```shell
 ab -c100 -n100000 -k -p PersonInfo.record -T 'application/octet-stream' \
- 'http://127.0.0.1:8080/personinfo/put/1?benchmark_only=1024'
+ 'http://127.0.0.1:8080/personinfo/put/1?benchmark_only=10240'
 ```
 Where, PersonInfo.record:
 ```
